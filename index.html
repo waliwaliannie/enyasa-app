@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Download E-Nyasa App</title>
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #00a859, #f37021);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* hide vertical scroll */
+}
+
+.app-card {
+  background: #fff;
+  border-radius: 25px;
+  padding: 30px 25px;
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 12px 35px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 95%;
+  max-height: 700px;
+  box-sizing: border-box;
+}
+
+.app-card img.logo {
+  width: 100px;
+  height: 100px;
+  border-radius: 20px;
+  margin-bottom: 15px;
+}
+
+.app-card h1 {
+  color: #00a859;
+  margin: 0 0 10px 0;
+  font-size: 28px;
+}
+
+.app-card p.description {
+  color: #555;
+  font-size: 15px;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.carousel-wrapper {
+  overflow: hidden;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  width: 100%;
+}
+
+.carousel {
+  display: flex;
+  gap: 10px;
+  animation: scroll 20s linear infinite;
+}
+
+.carousel img {
+  width: 120px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 15px;
+  flex-shrink: 0;
+}
+
+/* Animation */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.features {
+  text-align: left;
+  color: #555;
+  font-size: 14px;
+  list-style: disc;
+  padding-left: 20px;
+  margin-bottom: 15px;
+  overflow: hidden;
+}
+
+.download-btn {
+  display: inline-block;
+  padding: 14px 32px;
+  font-size: 17px;
+  color: #fff;
+  background: #f37021;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.download-btn:hover {
+  background: #d95b1d;
+}
+
+@media(max-width:500px){
+  .app-card { padding: 20px 15px; height: 95%; }
+  .carousel img { width: 100px; height: 180px; }
+  .app-card img.logo { width: 90px; height: 90px; }
+  .app-card h1 { font-size: 24px; }
+  .download-btn { font-size: 16px; padding: 12px 25px; }
+}
+</style>
+</head>
+<body>
+
+<div class="app-card">
+  <div>
+    <img src="images/enyasa.jpg" alt="Enyasa Logo" class="logo">
+    <h1>E-Nyasa App</h1>
+    <p class="description">Order gas, solar products, pay bills, and manage your energy efficiently anywhere!</p>
+  </div>
+
+  <!-- Screenshots Carousel -->
+  <div class="carousel-wrapper">
+    <div class="carousel">
+      <img src="images/home.jpeg" alt="Home">
+      <img src="images/products.jpeg" alt="Products">
+      <img src="images/order.jpeg" alt="Order Gas">
+      <img src="images/payment.jpeg" alt="Payment">
+      <!-- duplicate for seamless scroll -->
+      <img src="images/home.jpeg" alt="Home">
+      <img src="images/products.jpeg" alt="Products">
+      <img src="images/order.jpeg" alt="Order Gas">
+      <img src="images/payment.jpeg" alt="Payment">
+    </div>
+  </div>
+
+  <ul class="features">
+    <li>Order gas and solar products online</li>
+    <li>Pay bills directly in the app</li>
+    <li>Track your deliveries</li>
+    <li>Secure payments and account management</li>
+  </ul>
+
+  <a href="EnyasaApp.apk" class="download-btn" download>Download App</a>
+</div>
+
+</body>
+</html>
